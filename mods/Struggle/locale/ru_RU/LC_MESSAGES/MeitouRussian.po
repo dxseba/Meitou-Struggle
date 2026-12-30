@@ -1,0 +1,112 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Toggle struggle failure punishment"
+msgstr "Наказание за неудачу в борьбе"
+
+msgid "Toggle NPC struggle"
+msgstr "Сопротивление неигровых персонажей"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Chance per stat point (%)"
+msgstr "Шанс за очко характеристики (%)"
+
+msgid "Each point of Strength + Toughness above the carrier's adds this much to the 50 % base."
+msgstr "Каждая точка силы + жесткости над носителем добавляет это к 50-процентной базе."
+
+msgid "Minimum chance (%)"
+msgstr "Минимальный шанс (%)"
+
+msgid "Your characters"
+msgstr "Ваши персонажи"
+
+msgid "Maximum chance (%)"
+msgstr "Максимальная вероятность (%)"
+
+msgid "Cooldown after a failure (s)"
+msgstr "Охлаждение после неудачи (s)"
+
+msgid "Extra cooldown after a failure (s)"
+msgstr "Дополнительное охлаждение после сбоя (s)"
+
+msgid "Your characters only"
+msgstr "Ваши персонажи только"
+
+msgid "Off: the Struggle row is offered for any carried character."
+msgstr "Off: Ряд борьбы предлагается для любого переносимого персонажа."
+
+msgid "NPC struggle"
+msgstr "Борьба NPC"
+
+msgid "Carried NPCs try to break free on their own (Alt+7 by default)."
+msgstr "Перевозимые NPC пытаются вырваться на свободу самостоятельно.Alt+7 по умолчанию)."
+
+msgid "NPC base cooldown (s)"
+msgstr "Охлаждение базы NPC (s)"
+
+msgid "NPC minimum chance (%)"
+msgstr "Минимальный шанс NPC (%)"
+
+msgid "NPC maximum chance (%)"
+msgstr "Максимальный шанс NPC (%)"
+
+msgid "Failure punishment"
+msgstr "Неисполнение наказания"
+
+msgid "A failed struggle is slapped and knocked out (Alt+6 by default)."
+msgstr "Неудачная борьба защелкивается и выбивается из колеиAlt+6 по умолчанию)."
+
+msgid "Failure"
+msgstr "неудача"
+
+msgid "Slap damage (head)"
+msgstr "Урон от пощёчины по голове"
+
+msgid "Shortest knock-out (s)"
+msgstr "Самый короткий нокаут (s)"
+
+msgid "Longest knock-out (s)"
+msgstr "Самый длинный нокаут (s)"
+
+msgid "Message seconds"
+msgstr "Сообщение секунды"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Auto follows the game's language."
+msgstr "Авто следит за языком игры."
+
+msgid "Struggle failed! The enemy angrily slapped you!"
+msgstr "Борьба провалилась! Враг сердито ударил тебя!"
+
+msgid "Struggle failed..."
+msgstr "Борьба провалилась..."
+
+msgid "Unconscious - cannot struggle"
+msgstr "Бессознательное - не может бороться"
+
+msgid "Head health below zero - cannot struggle"
+msgstr "Здоровье головы ниже нуля - не может бороться"
+
+msgid "Cannot struggle: state or carrier unavailable"
+msgstr "Не может бороться: государство или перевозчик недоступны"
+
+msgid "Release could not be confirmed - try later"
+msgstr "Освобождение не подтвердилось - попробуйте позже"
+
+msgid "Failure punishment: ON"
+msgstr "Наказание за неисполнение: ON"
+
+msgid "Failure punishment: OFF"
+msgstr "Наказание за неисполнение: OFF"
+
+msgid "NPC Struggle: ON"
+msgstr "NPC Борьба: ON"
+
+msgid "NPC Struggle: OFF"
+msgstr "NPC Борьба: Вне игры"

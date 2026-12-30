@@ -20,6 +20,7 @@ public sealed class StruggleMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         Texts.GameLanguage = context.Language;
         var group = context.AddSettings(Settings);
         context.AddSystem("struggle", _ => Running = new StruggleSystem(context.Population, context.Data, context.RngPurpose), SystemAnchor.End);
